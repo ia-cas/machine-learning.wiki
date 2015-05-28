@@ -1,3 +1,4 @@
+#[KNN and Decision Tree](https://www.zybuluo.com/bird/note/108544)
 #1 KNN算法
 
 KNN算法，又译K-近邻算法，是一种用于**分类**和**回归**的非参数统计方法。在这两种情况下，输入包含特征空间中的 k 个最接近的训练样本。
