@@ -5,7 +5,7 @@ KNN算法，又译K-近邻算法，是一种用于**分类**和**回归**的非�
 *	在k-NN回归中，输出是该对象的属性值。该值是其 k 个最近邻居的值的平均值。
 
 邻居都取自一组已经正确分类（在回归的情况下，指属性值正确）的对象。
-![Alt text](./1IIPQ[LYOTPEOXP3}0@O81.png)如图所示，有两类不同的样本数据，分别用蓝色的小正方形和红色的小三角形表示，而图正中间的那个绿色的圆所标示的数据则是待分类的数据。也就是说，现在， 我们不知道中间那个绿色的数据是从属于哪一类（蓝色小正方形or红色小三角形），下面，我们就要解决这个问题：给这个绿色的圆分类。
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/00.png)如图所示，有两类不同的样本数据，分别用蓝色的小正方形和红色的小三角形表示，而图正中间的那个绿色的圆所标示的数据则是待分类的数据。也就是说，现在， 我们不知道中间那个绿色的数据是从属于哪一类（蓝色小正方形or红色小三角形），下面，我们就要解决这个问题：给这个绿色的圆分类。
 *	如果K=3，绿色圆点的最近的3个邻居是2个红色三角形和1个蓝色小正方形，少数从属于多数，基于统计的方法，判定绿色的这个待分类点属于红色的三角形一类。
 *	如果K=5，绿色圆点的最近的5个邻居是2个红色三角形和3个蓝色的正方形，少数从属于多数，基于统计的方法，判定绿色的这个待分类点属于蓝色的正方形一类。
 
@@ -74,8 +74,7 @@ Kd树是一种对k维空间中的实例点进行存储以便对其进行快速�
 3）直到两个子区域没有实例存在停止。
 
 例：6个二维数据点{（2,3），（5,4），（9,6），（4,7），（8,1），（7,2）}
-![Alt text](./658EW}MYGU[XS5X4U5VQ7.png)
-
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/658EW%7DMYGU%5BXS5X4U5VQ7.png)
 ###1.3.2 搜索kd树
 
 利用kd树可以省去对大部分数据点的搜索，从而减少搜索的计算量。这里以最近邻为例。
@@ -92,7 +91,7 @@ Kd树是一种对k维空间中的实例点进行存储以便对其进行快速�
 如果实例点是随机分布的，kd树搜索的平均计算复杂度为**O(logN)**.
 
 例：6个二维数据点{（2,3），（5,4），（9,6），（4,7），（8,1），（7,2）}建立的kd树 搜索（2,4.5）的最近邻点。
-![Alt text](./22.png)    ![Alt text](./11.png)
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/22.png)   ![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/1111.png)
 
 ***
 
@@ -106,7 +105,7 @@ Kd树是一种对k维空间中的实例点进行存储以便对其进行快速�
 **定义**：分类决策模型是一种描述对实例进行分类的树形结构。决策树由节点和有向边组成。结点有两种类型，内部结点（表示一个特征或属性）和叶结点（表示一个类）。
 **分类**：从根结点开始，对实例的某一个特征进行测试，根据测试结果，将实例分配到其子结点；这时，每一个子结点对应着该特征的一个取值。如此递归地对实例进行测试并分配，直至到达叶结点。最后将实例分到叶结点的类中。
 决策树示意图如下，圆和方框分别代表内部结点和叶结点
-![Alt text](./33.png)
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/33.png)
 
 **学习**：假设给定数据集$D=\{(x_1,y_1 ),(x_2,y_3 ),…,(x_N,y_N )\}$，其中$x_i=(x_i^{(1)},x_i^{(2)},…,x_i^{(n)})^T$为输入实例，n为特征个数，$y_i∈\{1,2,…,k\}$为类标记，$i=1,2,…,N$，N为样本容量。学习的目标是根据给定的训练数据集建一个决策树模型，使它能够对实例进行正确的分类。
 决策树学习的算法通常是一个**递归的选择最优特征**，并根据该特征对训练数据进行分割，使得对各个子数据集有一个最好的分类的过程。
@@ -156,7 +155,7 @@ $g_R (D,A)=\frac{g(D,A)}{H_A (D)}$
 C4.5算法对ID3算法进行了改进，C4.5在生成过程中，用**信息增益比来选择特征**。
 
 例：
-![Alt text](./44.jpg)
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/44.jpg)
 
 A = {年龄，有工作，有自己的房子，信贷情况}
 >1）计算各特征对数据集D的信息增益：
@@ -167,7 +166,7 @@ A = {年龄，有工作，有自己的房子，信贷情况}
    $ g(D2,A1) = 0.251, g(D2,A2) = 0.918, g(D2,A4) = 0.474$
    **选择特征A2（有工作）作为结点的特征**。从这一结点引出的两个子结点都成为叶结点。
 
-![Alt text](./55.jpg)
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/55.jpg)
 
 ##2.4 决策树的剪枝
 决策树生成算法递归产生决策树的过程容易出现过拟合现象，解决这个问题的办法是对已生成的决策树进行简化，这个简化的过程成为剪枝。
@@ -220,14 +219,14 @@ $Gini(D,A)=\frac{|D_1 |}{|D|}  Gini(D_1 )+\frac{|D_2 |}{|D|}  Gini(D_2 )$							
 3）对两个子结点递归调用1）和2），直至满足停止条件。
 4）生成CART决策树。
 
-![Alt text](./66.jpg)
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/66.jpg)
 
 ###2.5.2 CART剪枝
 
 在剪枝过程中，计算子树的损失函数：$C_α (T)=C(T)+α|T|$， 其中，T为任意子树，$C(T)$为对训练数据的预测误差，|T|为子树的叶结点数。
 
-![Alt text](./77.png)
-![Alt text](./88.png)
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/77.png)
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/88.png)
 
 
 Breiman等人证明：*可以用递归的方法对树进行剪枝*。将**α从小增大**，产生一系列区间$[α_i,α_{(i+1)} ),i=0,1,…,n$；剪枝得到的子树序列对应着区间$α∈[α_i,α_{(i+1)} ),i=0,1,…,n$的最优子树序列$\{T_0,T_1,…,T_n\}$，序列中的子树是嵌套的。
@@ -237,14 +236,13 @@ Breiman等人证明：*可以用递归的方法对树进行剪枝*。将**α从�
 当$α=\frac{C(t)-C(T_t)}{|T_t |-1}$，$T_t$与t有相同的损失函数，而t的结点少，因此t为$T_t$更可取，对$T_t$剪枝。
 
 >CART剪枝算法:
->![Alt text](./99.png)
+>![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/99.png)
 >
 问题：步骤（6）中“回到步骤（4）”是不是应该是“回到步骤（3）”？？？
 
-![Alt text](./111.png)
-![Alt text](./222.jpg)
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/111.png)
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/222.jpg)
 
 这里的A就是算法中的g(t)。（是不是应该也计算t1的g(t)，因为t1也是内部结点？？？）
 
-![Alt text](./333.png)
-
+![enter image description here](http://7xixe8.com1.z0.glb.clouddn.com/333.png)
